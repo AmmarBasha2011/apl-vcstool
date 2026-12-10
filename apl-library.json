@@ -3,7 +3,7 @@
  "package": "vcstool",
  "version": "1.0.0",
  "title": "مكتبة vcstool للغة APL",
- "description": "مكتبة vcstool للغة APL. كلمات عربية للغة APL تلف حزمة vcstool.",
+ "description": "تنفيذ أوامر التحكّم بالإصدارات على مستودعات متعددة بأسماء عربية: الاستنساخ والدفع.",
  "entry": "vcstool_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
